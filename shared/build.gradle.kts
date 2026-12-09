@@ -15,6 +15,7 @@ sqldelight {
     databases {
         create("OpenLibraryDatabase") {
             packageName.set("com.jetbrains.kmpapp.db")
+            srcDirs.setFrom("src/commonMain/sqldelight")
         }
     }
 }

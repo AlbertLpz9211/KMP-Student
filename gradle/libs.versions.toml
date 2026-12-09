@@ -15,7 +15,7 @@ ktor = "3.4.3"
 material3 = "1.11.0-alpha07"
 ktlint = "12.1.1"
 detekt = "1.23.8"
-sqldelight = "2.0.2"
+sqldelight = "2.4.1"
 kotlinx-datetime = "0.6.0"
 
 [libraries]
